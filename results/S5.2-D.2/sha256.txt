@@ -1,0 +1,9 @@
+29cc848fde1b8c9b956db626dce4e6fb7f1195301aa24a96b90f34e258a1714f *results/S5.2-D.2/approval-authenticity.md
+d45cb85e1cd9e8005c22abeeb74d7fa3d07b39d41fd675502bddeb15cc22c048 *results/S5.2-D.2/replay-ledger-semantics.md
+2934a6d3c5957db1143d1406f041cea037d32f34f98c2b25baa76af58c8cd279 *results/S5.2-D.2/provider-crash-recovery.md
+fdce8bc8e6e0cf787cbe154c4cb6569d629613ed68563c222cc9dceb49b2bbf9 *results/S5.2-D.2/if-match-and-outcome-semantics.md
+839c5cfc069041a3fef66cd38c2b5f3eacbc9ed9af7398f4e31ba7c5d605fc80 *results/S5.2-D.2/rejection-evidence.md
+9b79bcbc9a28f10e6c67777e55afab386e67a79dca95bdd3cd736da62384c4a6 *results/S5.2-D.2/updated-solution-comparison.md
+32a147bb2ad781917fad5414c49327eb966e20f34a6eff353f0b2a3c66abe328 *results/S5.2-D.2/attack-scenarios.md
+f04c836f3826a3828191b2c2f0ada6ade879f455b41c65391e26bcd2cb8c9cac *results/S5.2-D.2/decision.md
+f8969cf15b49778e19f7495e6d013ee6f08c3ff801568398ec9ccd18b7f1b4ee *results/S5.2-D.2/primary-source-index.md
