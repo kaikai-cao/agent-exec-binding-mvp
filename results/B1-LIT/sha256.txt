@@ -1,0 +1,13 @@
+B.1 CVA Runtime Binding Audit — SHA256 manifest
+COMPUTED_BY=EXTERNAL_PYTHON_SHA256
+SHA256_OF_SELF=EXCLUDED
+
+reports/B1-CVA-runtime-binding-literature-audit.md BYTES=12177 SHA256=50dd28459742a7d4178837fa9ab495efc973142fde9e0a3f5d729d86c31ae98f
+results/B1-LIT/source-implementation-matrix.md BYTES=14693 SHA256=bd23b8426be755353c0f8e9f8ac15c1749cf17ccdaf06c16c8dfb02d396b3f96
+results/B1-LIT/related-work-matrix.md BYTES=14206 SHA256=95cd62205893d8f01df266208aa63fcaf550c289c75528ab7e343b85e4d490e0
+results/B1-LIT/threat-model-gaps.md BYTES=8498 SHA256=d496828da9132bc449af6ad1be60ba7451a37378dbb3c110eb995780b9052135
+results/B1-LIT/zkp-necessity-analysis.md BYTES=6823 SHA256=b77df4e9c3a0ba2525aa5ed9472bd9868461526784197f4e7283b44ae174aea6
+results/B1-LIT/research-hypotheses.md BYTES=8906 SHA256=e00a52dcd7d854c34ad977c304135d5dd710f62155ebb9f921e9c7400868dcba
+results/B1-LIT/next-stage-decision.md BYTES=6290 SHA256=42f99f57e007396e8409a8d4c7b4d34cdd12005a0f9dfed9b39f128e59b90d55
+results/B1-LIT/evidence-limitations.md BYTES=5996 SHA256=e24da5fe43b1c99ab064d29cff93e6dd122f403598296db1c49a1b747515044f
+results/B1-LIT/exit-code.txt BYTES=682 SHA256=0047b2768e16a22a7baa705c7f30d65bd942ac488f689c9493c705fee6d339e1
