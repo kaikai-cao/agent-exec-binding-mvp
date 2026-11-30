@@ -1,0 +1,8 @@
+f656e880dfbf1e7cd420fd9d5f65db36e6819ac36bea98de2a212ce12d117bd1 *results/S5.2-D.1/scenario-and-formal-model.md
+5f0915137bf4af9c1087c27f32cc6ed8d803e7877aa127805bdea0e050a263b7 *results/S5.2-D.1/property-coverage-matrix.md
+47a67669dcf0708b058dd030018f8559f05179b5d4bdbae2e00f86334fe6ef7a *results/S5.2-D.1/attack-timelines.md
+28c34514b354342336b92b6dea5a6cd85ff52921d9475a23b3675b59661e2c73 *results/S5.2-D.1/provider-extension-draft.md
+ef712fd0aaa8a6df21529a0884644a472b82217c2f9427237e6eda453b026474 *results/S5.2-D.1/state-semantics-and-outputs.md
+7077a60c83052253051cbbfe6ec62c307ce014ee086f7b7fbb9082d7c7f6ae0c *results/S5.2-D.1/zk-jwt-feasibility.md
+5f4689c70d5998dfc5ab2db7a507d46010e541da4f0e8cb7b9ab64d996befe30 *results/S5.2-D.1/decision.md
+764899a44375a6415df0de2ee4ccf669f6a6fe8b7dbf4711963abaf2ab8f0b17 *results/S5.2-D.1/primary-source-index.md
