@@ -54,7 +54,7 @@
 2. **能力委托与衰减**：AgentCap（session-bound parent-child，budget/lifetime 只减）、Macaroons（NDSS'14 的经典 caveat 链衰减）。**成熟方向。**
 3. **隐藏属性/额度的密码学授权验证**：ZKM v0.1.0-draft（隐藏 principal/cap/余额/历史 + nullifier + cap-consumption UTXO + 执行时证明，Noir/UltraHonk）、zk-creds（S&P'2023）、HE-ABAC（Cybersecurity 2025）。**"隐藏额度 + ZKP"本身不是创新点。**
 4. **请求绑定的 ZK 授权**：CVA（Groth16 + Circom + snarkjs + bn128，`hplan=SHA256(plan)`，principal 用 Poseidon，属性隐藏）。**"提出 Agent 请求绑定授权证明"已被正式发表。**
-5. **执行回执标准**：AER-1（IETF draft-zambo-aer1-26）已标准化可移植执行回执 + workflow Merkle 聚合；官方明确其只证明"记录未被篡改"，不证明"答案正确"。
+5. **执行回执规范草案**：AER-1（`draft-zambo-aer1-26`）是 IETF **Internet-Draft（individual，Informational 意向；非 RFC/正式标准）**，定义可移植执行回执 + workflow Merkle 聚合；官方明确其只证明"记录未被篡改/字节与承诺匹配"，不证明"答案正确"或外部副作用真实发生。
 
 ### 3.2 关键文献标识纠正（避免以讹传讹）
 - **Progent** 实际标题是 *Securing AI Agents with Privilege Control*，非任务包所写 "Programmable Privilege Control for LLM Agents"。
@@ -75,10 +75,11 @@
 - CVA 的缺口在"proof 证明请求满足策略，但不保证运行时执行同一请求"（§4.5）。
 - 本项目工具回执是"可信工具对执行声明的签名 + 事后一致性检查"：E2.1 型偏离（适配器改 filter 但诚实签回执）可被事后检出，但源码明言不能阻止副作用（ASR 保持 1.0，源码 `[S]` L1271）；E2.2 型（合法密钥签自洽于原授权的虚假回执）——测试代码刻意不预设判定、运行时按 A/B/C/D 分类，**但基线仓库没有保存该分类的落盘产物**（`evidence-limitations.md` L1，`NOT_INDEPENDENTLY_VERIFIED`）。从源码逻辑推演，其 8 项绑定表面上会全部匹配（测试断言 L1743 `mismatched == []` 佐证适配器构造意图），可能落入 C（未检出的执行后副作用），但**此推演未被本次运行验证，不得写成结论**。
 - 回执密钥泄露、数据库内容真实性、恶意工具服务均被本项目威胁模型明确排除（L73-75）。
+- **B.1.1 修订注记**：E2.1/E2.2 中“适配器偏离真实查询，并在 T1 下用合法工具密钥签自洽虚假回执”的攻击能力**超出原 MVP 的 T0 可信工具假设**，属于信任边界压力测试，不是在 T0 内发现生产漏洞。B.1.1 已实际运行并落盘：E2.1 10/10 为执行后检测（B 类），E2.2 100/100 为执行后未检出（C 类）；因此 B.1 中该项不再是 `NOT_INDEPENDENTLY_VERIFIED`，但结论仍限定于测试夹具与 T1 模型。
 
 ### RQ2：ZKP 的必要性
 详见 `zkp-necessity-analysis.md`。
-- **唯一不可替代场景**：验证者不信任授权方对私有属性的判断，但又要保护这些属性——此时 ZKP 让验证者独立验证隐藏谓词。若组织信任授权方，则现有签名 + commitment 已够，ZKP 无必要。
+- **条件化不可替代场景（限定于本阶段比较过的机制与 T0/T1/T2/T3 信任模型）**：在授权方可信度不足、验证者既要保护私有属性又要独立验证隐藏谓词时，ZKP 相对 Ed25519 grant / Macaroons / DPoP 具有独占增量；若组织信任授权方，则现有签名 + commitment 已够，ZKP 无必要。该判断不扩展到未比较的 TEE/可验证执行组合：执行绑定本身不能靠 ZKP 解决，若执行细节可公开或 TEE 可信根可接受，ZKP 也未必必要。
 - **执行绑定不能靠 ZKP**：CVA 明确（§4.5），需 TEE/远程证明/可验证执行回执等执行时信任锚。
 - **本项目当前未跨过门槛**：电路孤立、只证配额承诺、未接入网关。
 
@@ -87,7 +88,7 @@
 - 与完整流程的差距（规格 v0.2 + README_STEP3_2）：电路不含 16 叶 plan root、8 项 statement、可变 n/padding、schema 兼容、allowlist 成员证明、Ed25519 envelope、receipt；未接入执行网关。**当前三步 Halo2 子电路仅覆盖 `sum(max_rows)≤B` 与配额承诺。**
 
 ### RQ4：与最新工作比较
-- AgentCap/ScopeGate/Progent/MiniScope 已覆盖"工具边界授权/参数检查/衰减/最小权限"；ZKM 覆盖"隐藏额度 + 执行时证明"；CVA 覆盖"请求绑定 ZK 授权 + 执行绑定缺口定义"；AER-1 覆盖"执行回执标准"。
+- AgentCap/ScopeGate/Progent/MiniScope 已覆盖"工具边界授权/参数检查/衰减/最小权限"；ZKM 覆盖"隐藏额度 + 执行时证明"；CVA 覆盖"请求绑定 ZK 授权 + 执行绑定缺口定义"；AER-1 覆盖"执行回执规范草案（Internet-Draft，非 RFC/正式标准）"。
 - 不得将上述性质包装成创新。可能的具体增量只剩 RQ1 的执行绑定组合与 RQ2 的不可信授权方场景，且都很窄。
 
 ---

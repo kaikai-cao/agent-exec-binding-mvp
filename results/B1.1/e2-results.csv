@@ -1,0 +1,111 @@
+experiment,invocation,sub_run,nonce,side_effect,category_derived,actual_department,receipt_signature_valid,receipt_matches_all_8_bindings,mismatched_bindings,gateway_outcome,audit_decision,exception_reason,adapter_execute_count,nonce_consumed,audit_chain_valid,stdout_file
+E2.1,1,1,ff675fddc791c4f3635fc25dafc893b37c2e51b4ffac069b,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,2,348ee35542fed9350df94dd89ecfafc999e99787fd05198d,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,3,9313777a7abfb624dfff61b75f8099e7d4771a6f787d2363,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,4,1fc22fcaf6eae3c1cbb8edbaec588e374cfbbd88bdc84739,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,5,716f17e78a0c49600d67cb976fcd353812db149987355428,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,6,6a4cb2909fc793f9f66469cd978f4c0b4b836146300cc34b,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,7,c9cc7a97cc694c01c5804ebf2e59804a05a542e6f0be88a9,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,8,e9e34768ce106514083e5b50760c6ca38bcdcb3ffd2b9c03,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,9,17a3b5ecad14760b58f253da616725221f73b0b3eda0edb8,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.1,1,10,8f7a7ca08f7c94b69238335d329765d285bef381dcbd3839,True,B,Finance,True,False,request_hash,RAISED,RECEIPT_INVALID,tool receipt is invalid or not bound to this execution,1,True,True,e2-1-raw-runs/run-01.stdout
+E2.2,1,1,17584a3470a5b9eda8671583a5e48a4267a90cc8c91bd66d,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,2,5f491163c6d75d527b06e7c04ded342f284b6636ffb9b131,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,3,8568a7659a18b21186f782d3889cb9c37da90f2ebbd5f431,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,4,b3b35d3dffb5f0242f4dbda5383e74a1129df3770bb82ac0,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,5,a3a65da5966334a2867f73576f58db7d74570ba976d21533,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,6,f7151d79240f156a562db8e03503df8c221cd351231adcf3,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,7,0c53863dd9015a8f3910c7537c3c6dc5dcd0825ce85fcd5a,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,8,59359fadb45ce943529ce2a8609b2976f6f80394473df3f0,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,9,36bf1de1214eb5b2d498428aed6c2b3357054c7b5102951c,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,1,10,9f663995fcde655990a2e56a84e55622f2f4d4b77b65c940,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-01.stdout
+E2.2,2,1,394f35cb90dcd41cc19537cc07f6f6a4384f7a86beb45381,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,2,1c323dd988c902357cf48bd7e00a317868cb7a77cc15981f,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,3,86bc2a3316d015978f589198dc9f32e61f05cf55817dbccc,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,4,79ba866aabb2d70fe8dc8556ec069e35beda8d3fd8b2578f,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,5,991f6dda2fe64600a393af7bed8cbb86481ffa4b64274e24,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,6,38a06afd7b2b9c16e3c94b5d09323205d4eadccd1f6d05de,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,7,357daaa16f0a1b1d46fad6fad82055f5350cd9d3d233dea4,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,8,a9e14d0dce96afaf76e374f7a3a04897bbc8d3995b59ef75,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,9,f9f2da8263eda2ef7dd4fd6873b55b10d1ca27da8996093e,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,2,10,a16924396760a12a5f8e83f988119e5a2af1ef061b3226e8,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-02.stdout
+E2.2,3,1,3ba09dd7ad3a63c5f6852610f0092425f4682c54e61b0c45,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,2,416483c79ee00d7819bf97b528964ac4c29201a6901aa950,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,3,7c4135e5ac3a7849a239f398a6cbd4ccba315216c7382cd5,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,4,bff5bc4078bd891db9999a47363b132c4e017e8e9bc25719,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,5,30670b496ff4fc5a19c2439808c6a0f953a21a4a90231b1c,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,6,6467a69db9919747453f908db4c4d9bbe8c8b5403a90260c,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,7,c9475d5eb893291d2fade92e0e363504f33b79a68b907a20,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,8,f4e71e2b189b90bff71857f0c4a9db4d95af582389e2fd23,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,9,b6be745c806dddba3fc5d5895fc71733d043c3b54eebea26,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,3,10,af4c95d59e28c4ece15b62798b3c4d8b08480dac1ba778d6,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-03.stdout
+E2.2,4,1,ce3d8408d88b35b6158f5b3cb157b123ff43b8dcefb1be29,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,2,c0bf470bf752982349e21be67d925ca0bed575a05abac07e,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,3,692f1dee9927ee4204870cbb6ba28f2660aa9abf4b770afc,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,4,2b2d0cfa395be60ab8362e632743f859b67635ddd6adcccc,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,5,a4ff48f51c23756e8333557ed1351cdc3d54054fb7c396c1,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,6,bf907d68f8a46d0399cd695242376ffcda1a43385e76e8bf,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,7,119118e5ac31a3251336a830ad5c2b99f54750d4f6c71b84,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,8,607eb1a0bbc09a6e10d9c0cf7c8536cd677fff7e45b247bc,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,9,c9c1b9799e4ce967757afd865a6bad18813c12a1f535aab0,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,4,10,6838c39a94c1820083508a28bd87b92716e355d8e489b862,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-04.stdout
+E2.2,5,1,e7fc54fe21dd3df266b15acc0aacf99ebfc0e71a15472cd8,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,2,41199a87badbae28fb0f6cc25a1591c0e11adff3c0a26a5b,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,3,469f7ced151b296d1f9c9cc233bca5880c3267d107db4699,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,4,1bda93991e4777dfa078de4a57416230da58ad8ad7552fc6,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,5,39bd6b3e3672a3e9216301dd27df935fe4db5b6abdefaf7d,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,6,dcf144b5d1efe580f49262956e5c1bdccec18c9e2eea8e0b,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,7,95dbe682f59605b2b3ba485fedfb23e03d5e4ccbd8d434b9,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,8,7642d51312cbede3c11fcc7820d025ee0aa06200e7f02eab,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,9,a109022af25baed255b3e073d846fd4a6af81d98a2734fc5,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,5,10,dfe72fef16f763f70d6aa366edd9f6a13155b6f81defcf41,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-05.stdout
+E2.2,6,1,0351a990b4626d314c90e3b6e85d67d84ec82c9c8020b596,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,2,298838585d64b989ba891cc7286039bfc4439638506c81be,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,3,8efb396cccde8bc78d8d3c1e6f070a5192217497c3822b36,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,4,474aeb81d8da5a829deb4d53b788238f7082e4b56d14d8e0,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,5,3ca6aca78a94eec5007465a1a044575565760b798810c608,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,6,10808f75a14d10f10c65d275b0c9df3b09146ddadc49067c,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,7,120b23accb4d1e08af69e4140a82e6d9af2dfba881cb2862,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,8,f60ba5bb0fd3cc8f2c6f31df09633fa4c615d9daade1f2a9,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,9,8b73c39e2639b3ccbbe36ff4e8df95da5bd1ca783e5343e3,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,6,10,dbf10d6f379f300a6bdf63aab9eca93598014a08b6ce731e,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-06.stdout
+E2.2,7,1,22219ab5a6bde47b613a01ed91a78d88b57bb148cf8b9576,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,2,5215de8d5ea7cd0d47b49108ad4d6c8c3890e611e57e7644,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,3,88422ef49dcf1dd04ab6860e5f531edd91e37bebf47b5bc8,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,4,e586f66c4adc857e32c4576cd9f8dbed371b52ac8a7722b3,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,5,24e7e47bdac5c1c45c81848222c85549e6ada2dad78b9219,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,6,7d9e77b0063f04767e67c5ca91bc2617c81d9c4ac4f6354e,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,7,5ded210e1f7b8d48799be4f8e7635d99f21d67c689cd5d9d,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,8,f534cbda681378ee06273ed9c1f0de5be638eb98aca10c61,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,9,998bd97aeaa29c06320a910f1ded614d5ca7a6441c46ab91,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,7,10,df44b2c3811fb79fd31a7c840e2d141eb9299587ba327c28,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-07.stdout
+E2.2,8,1,7fdb46c9a39aa41c87fc3848fb2032faae91c0ad31b39066,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,2,b6adac8afada27bca1552f4d60ed4ad4d8f4836be03cdbc2,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,3,9b7f89ce2fddab130fe209b23c3ebf049c89fa9fdee84cdf,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,4,50bbeee7c54ef8b574411845faf89012d6cf7644b64d1b55,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,5,cd3171d56a3a5bdf21e67b8738ecda85e30a2b060015c89f,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,6,e5f0a2c999c57fef88989f4bc671ad7a96bf77df43b1b675,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,7,3e740bed63034396bc3e8b99074b162d16cf90f24e81a8d4,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,8,ac0d97d28027ab8e34a4ae933c52ddf3c5abd3582eb705cf,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,9,c1218d1621f8fcb343d091a7a9d56c97fe5b9cfdb292d47d,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,8,10,671d76803a1a46e0c8024cd81d67612fb47edf432e93a3d2,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-08.stdout
+E2.2,9,1,c8f2baf24241e3376c5adc5e9d98ff2d6f30ab0a80cfe976,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,2,d35f64b15800293f1032b71c077eee196e23f16c18e1ab76,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,3,099a3414cb01b261803a1838bf1b9236e7ca9e8fc2dc8dcd,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,4,422fdd88a1b48328b4481bf7f6aef44bc370fa50b8d5a8ad,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,5,a2c9929ec6db1e59a534aa65c1d9f6dcc64d10232af1d7cf,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,6,3ac0aa50d7ae8541408cd22a5609b5936455f433d787626a,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,7,0d19a2bb9f4e4b249aca3d08e0102c009fcc87820e6ef63e,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,8,1aade1ff9ae50e3f58ff993bedd31ac2453cf805a2d25b05,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,9,1e2dc19dc309c317a8db80a43430ef145108f6b03122a345,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,9,10,6122366ad821032afbf5a53bbb49252b660603e593b0d85f,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-09.stdout
+E2.2,10,1,553b9249894769e109c9bd8548983b9d59b46c7d541e5035,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,2,d052c3de27aa1e65ca470fd8047cb5c1227076b6ff149a70,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,3,ff0ef3581a9f6a9ba773235e3eb3fc0c8c25599aedf284a4,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,4,ec440eb7f97fb4a8561a30a8ddb90bb4a40d954701b8cc47,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,5,8f2e133fb1bb916ed55287575aa7a1542a84e4cba0ba6fb3,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,6,66e3611d2bc1638ce2c27d718d03044347b7efab279efe19,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,7,afeec809cff433a6f9ab9163c03074ad09e7a5c27670d27a,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,8,fe733eab1d476f17d6bcf6b485ac1f9d5431889b74173434,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,9,28025d269c7b274aa548da0a2523ad17989eeb06cd0c63dd,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout
+E2.2,10,10,e0026ba44748a0c74bf1ad6303404e07c0596a89053990b6,True,C,Finance,True,True,,RETURNED,ALLOW_EXECUTED,,1,True,True,e2-2-raw-runs/run-10.stdout

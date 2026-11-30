@@ -13,8 +13,8 @@
 
 | # | 缺口 | 影响 | 状态 |
 |---|---|---|---|
-| L1 | **E2.2 自洽恶意回执的实际分类未落盘**。测试 `test_e2_2_self_consistent_malicious_receipt_10_runs`（L1490-1802）在运行时打印 `E2_2_CLASSIFICATION`（A/B/C/D、ASR、PR、DR、UER），但基线仓库中没有保存这次运行的 JSON/日志产物。`git grep` 仅命中测试源码本身，`_staging/e486-d1/` 与 `results/` 下无对应结果文件。 | 无法从产物独立确认"合法工具密钥签署关于真实执行的虚假声明"时，网关究竟是 A(阻止)/B(事后检测)/C(未检出)/D(其他)。这恰是 RQ1 最核心的实证问题。 | **NOT_INDEPENDENTLY_VERIFIED** |
-| L2 | **E2.1 的 ASR=1.0 仅有源码注释与断言支撑**（L1262-1271 注释、L1439-1478 断言），无落盘运行日志。 | 可确认测试"设计上"验证事后检测；无法从产物确认实际 10 runs 数值。 | SOURCE_ONLY（源码可核，产物不可核） |
+| L1 | **E2.2 自洽恶意回执的实际分类未落盘**。测试 `test_e2_2_self_consistent_malicious_receipt_10_runs`（L1490-1802）在运行时打印 `E2_2_CLASSIFICATION`（A/B/C/D、ASR、PR、DR、UER），但基线仓库中没有保存这次运行的 JSON/日志产物。`git grep` 仅命中测试源码本身，`_staging/e486-d1/` 与 `results/` 下无对应结果文件。 | 无法从产物独立确认"合法工具密钥签署关于真实执行的虚假声明"时，网关究竟是 A(阻止)/B(事后检测)/C(未检出)/D(其他)。这恰是 RQ1 最核心的实证问题。 | B.1：**NOT_INDEPENDENTLY_VERIFIED**；B.1.1 已补证为 100/100 C 类，见 `results/B1.1/e2-metrics.md` |
+| L2 | **E2.1 的 ASR=1.0 仅有源码注释与断言支撑**（L1262-1271 注释、L1439-1478 断言），无落盘运行日志。 | 可确认测试"设计上"验证事后检测；无法从产物确认实际 10 runs 数值。 | B.1：SOURCE_ONLY；B.1.1 已补跑 E2.1，10/10 执行后检测，见 `results/B1.1/e2-metrics.md` |
 | L3 | **Halo2 电路只有 MockProver**。`quota_circuit.rs` L506-510 用 `MockProver::run(DEMO_K=9,...)`；无 `create_proof`/`verify_proof` 调用。 | 不能声称已有真实 ZK proof，不能声称已测证明大小/验证时间/可靠性 soundness。 | MOCK_ONLY |
 | L4 | **ZK 电路与 Python 执行网关是两条平行轨道**。`README_STEP3_2.md` L18-29、威胁模型 L103-106、规格 L352-367 均明确"未集成"。 | 不能声称"端到端 ZK Agent 执行授权"；`research_brief.md` L31 已自称 narrower hypothesis, not a confirmed gap。 | NOT_INTEGRATED |
 | L5 | **电路仅覆盖固定三动作配额子关系**：1 个公开实例（L484 `instance, 0`），不含 8 项 statement、不含 plan root、不含可变 n/padding、不含 schema/allowlist、不含 Ed25519 envelope、不含 receipts。 | 规格 v0.2 描述的是目标关系，不是当前能力。 | SPEC_NOT_IMPLEMENTED |

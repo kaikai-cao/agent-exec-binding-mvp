@@ -1,0 +1,11 @@
+B.1.1 experiment environment
+============================
+recorded_at=2026-11-30T11:08:48+08:00
+repository=D:/Research/agent-exec-binding-mvp
+branch=b1-1-execution-trust-anchor-audit
+HEAD=8b19181b040019ffcbf66906f954fd1168e391eb
+python=Python 3.13.14
+pytest=pytest 9.2.0
+shell_uname=MINGW64_NT-10.0-26320 DESKTOP-GMELEIR 3.6.9-b4195d69.x86_64 2026-06-06 17:49 UTC x86_64 Msys
+sha256_tests_test_agent_exec_binding.py=8836fe3d43b3eaa4bb21cb29c4bd3e598743da8c52d4164975bd468b3064faa2
+sha256_agent_exec_binding.py=6493b691d0d18805dab724e497600266c6d34142a2950ed636debbaca136a40d
