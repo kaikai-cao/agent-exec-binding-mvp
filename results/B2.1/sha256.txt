@@ -1,0 +1,9 @@
+53f63beb530b254ca5a64f838773eef73ecbc3ef74e2f47efcdb2a0755af1cd1 *reports/B2.1-minimal-security-goals-audit.md
+c7eff48e5efe7b67eb8e672ad77bababa300027b1938633ff8ade36c6f0ede6a *results/B2.1/mtdb-deep-review.md
+6dbe01f4f4a8871514904d428b1c2b4e8a25cf6deb616af739e92c0e9a4b2b71 *results/B2.1/execution-goals-E1-E2.md
+bcaca854b75c64be0d9b80bf886c50e502c1ab9ffb86f40a9ad9fe12799a1a8c *results/B2.1/minimal-relation.md
+952849e790d040dac1800602fcfc751b9e8b2ec61a74189ad2c206696bb364c7 *results/B2.1/trust-root-analysis.md
+8d14e9231e4ca35549e69b2af862c5a2de3bdf794fedbf914fee28d28e2b33e6 *results/B2.1/baseline-comparison.md
+7dbba5cd83aeb09f52d4b7b1936d477a2da385c2c78697020449ed4925fa8975 *results/B2.1/falsification.md
+0328ee81a507c690eb7ad0fd624b7ccf71e4e86ee266cdff81d30fd2dea797fc *results/B2.1/research-decision.md
+e3639815c6a171adf9eb235bc132a0d47a9bb1b14daa2ee3120e6472b4bd3b57 *results/B2.1/primary-source-index.md
