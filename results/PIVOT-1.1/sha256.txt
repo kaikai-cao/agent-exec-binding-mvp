@@ -1,0 +1,10 @@
+e7834fdcc1e5f2043f4274c4994ef6951b30fb0509809b3107d95936ada81ad2 *results/PIVOT-1.1/related-work-deep-review.md
+2b5582e009e8c8617aeb55c195c1cb5fff2db6d01a54ecd7f33cf5ec4835e2ce *results/PIVOT-1.1/delegateguard-analysis.md
+bf833502e7c1326acdbc7f4d67a8ba60a290abc38eee5c25fd4e2c3f9b16575e *results/PIVOT-1.1/dac-semantics-analysis.md
+55ffac54cb442f790ca931f9ed0c02457ae09aa84a4d959e019349c00961cafb *results/PIVOT-1.1/zkm-maturity-and-boundary.md
+3861276f6e80f0df76819a3cea4dc7f360a3f4df65a60b41672f75530ebd6812 *results/PIVOT-1.1/scenario-requirements.md
+26be2d231c4484365a44622790446c3643fd5691a727d58b195e182e91bfd6d3 *results/PIVOT-1.1/security-guarantee-matrix.md
+a5a7a4544187022d0ba28f2315da96f93fd41f3ddfb4648ebe0a32a8eddfd829 *results/PIVOT-1.1/trust-and-cost-matrix.md
+5065ac2d7b14c49d234e8e1e4ffe7e0128bb364cab60536c73b16a58267a7275 *results/PIVOT-1.1/candidate-positioning.md
+1b245eba569607a0ee991d326f6cbf7f9b379efb8a569ccd576117e91f27ced1 *results/PIVOT-1.1/falsification-and-decision.md
+9f594d9cecf9cca409128a1b15752667512d8ce5da09e7e0da6ef022977bb658 *results/PIVOT-1.1/primary-source-index.md
